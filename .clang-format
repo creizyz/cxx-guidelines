@@ -1,0 +1,44 @@
+---
+Language: Cpp
+BasedOnStyle: Microsoft
+
+# STY-02: Layout
+IndentWidth: 2
+ContinuationIndentWidth: 4
+TabWidth: 2
+UseTab: Never
+ColumnLimit: 160
+NamespaceIndentation: All
+AccessModifierOffset: -2
+IndentAccessModifiers: false
+
+# STY-02.06: Allman structural braces
+BreakBeforeBraces: Allman
+AllowShortBlocksOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortLambdasOnASingleLine: None
+AllowShortEnumsOnASingleLine: false
+
+# STY-03.01: West const
+QualifierAlignment: Left
+
+# STY-03.02: Pointer and reference alignment
+DerivePointerAlignment: false
+PointerAlignment: Middle
+ReferenceAlignment: Middle
+
+# STY-03.14 / STY-03.15: Constructor initializers
+BreakConstructorInitializers: BeforeComma
+PackConstructorInitializers: Never
+ConstructorInitializerIndentWidth: 2
+
+# STY-02.10: Avoid alignment-based formatting
+AlignConsecutiveAssignments: None
+AlignConsecutiveDeclarations: None
+
+# STY-02.04 / STY-02.05: Text conventions
+LineEnding: LF
+InsertNewlineAtEOF: true
+...
