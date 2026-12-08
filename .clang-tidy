@@ -1,0 +1,95 @@
+---
+Checks: >
+  -*,
+  clang-analyzer-*,
+  bugprone-*,
+  performance-*,
+  concurrency-*,
+  readability-identifier-naming,
+  readability-braces-around-statements,
+  readability-const-return-type,
+  readability-redundant-control-flow,
+  readability-redundant-declaration,
+  readability-redundant-smartptr-get,
+  readability-redundant-string-init,
+  readability-qualified-auto,
+  readability-avoid-const-params-in-decls,
+  misc-const-correctness,
+  misc-unused-parameters,
+  misc-unused-using-decls,
+  misc-include-cleaner,
+  modernize-use-nullptr,
+  modernize-use-override,
+  modernize-use-equals-default,
+  modernize-use-equals-delete,
+  modernize-use-nodiscard,
+  modernize-use-using,
+  modernize-use-bool-literals,
+  modernize-use-default-member-init,
+  modernize-use-transparent-functors,
+  modernize-avoid-c-arrays,
+  cppcoreguidelines-owning-memory,
+  cppcoreguidelines-narrowing-conversions,
+  cppcoreguidelines-pro-type-const-cast,
+  cppcoreguidelines-pro-type-cstyle-cast,
+  cppcoreguidelines-pro-type-member-init,
+  cppcoreguidelines-avoid-non-const-global-variables,
+  cppcoreguidelines-special-member-functions
+
+WarningsAsErrors: ''
+
+HeaderFilterRegex: '.*'
+SystemHeaders: false
+FormatStyle: file
+
+CheckOptions:
+
+  # STY-01.02: PascalCase types
+  readability-identifier-naming.TypeCase: CamelCase
+  readability-identifier-naming.ClassCase: CamelCase
+  readability-identifier-naming.StructCase: CamelCase
+  readability-identifier-naming.EnumCase: CamelCase
+  readability-identifier-naming.ConceptCase: CamelCase
+  readability-identifier-naming.TypeAliasCase: CamelCase
+  readability-identifier-naming.TypeTemplateParameterCase: CamelCase
+
+  # STY-01.03: camelCase functions and variables
+  readability-identifier-naming.FunctionCase: camelBack
+  readability-identifier-naming.MethodCase: camelBack
+  readability-identifier-naming.VariableCase: camelBack
+  readability-identifier-naming.ParameterCase: camelBack
+  readability-identifier-naming.MemberCase: camelBack
+  readability-identifier-naming.EnumConstantCase: camelBack
+
+  # STY-01.04: UPPER_SNAKE_CASE macros
+  readability-identifier-naming.MacroDefinitionCase: UPPER_CASE
+
+  # STY-01.05: Private member prefix
+  readability-identifier-naming.PrivateMemberCase: camelBack
+  readability-identifier-naming.PrivateMemberPrefix: 'm_'
+
+  # STY-01.12: snake_case namespaces
+  readability-identifier-naming.NamespaceCase: lower_case
+
+  # STY-01.13: Named constants
+  readability-identifier-naming.ConstantCase: UPPER_CASE
+  readability-identifier-naming.GlobalConstantCase: UPPER_CASE
+  readability-identifier-naming.StaticConstantCase: UPPER_CASE
+  readability-identifier-naming.ConstexprVariableCase: UPPER_CASE
+
+  # Immutable values are not necessarily semantic constants
+  readability-identifier-naming.LocalConstantCase: camelBack
+  readability-identifier-naming.ConstantParameterCase: camelBack
+  readability-identifier-naming.ConstantMemberCase: camelBack
+  readability-identifier-naming.ConstantMemberPrefix: 'm_'
+
+  # STY-02.07: Mandatory control statement braces
+  readability-braces-around-statements.ShortStatementLines: '0'
+
+  # CPP-01.08: Const correctness
+  misc-const-correctness.AnalyzeValues: 'true'
+  misc-const-correctness.AnalyzeReferences: 'true'
+  misc-const-correctness.AnalyzePointers: 'true'
+  misc-const-correctness.WarnPointersAsValues: 'true'
+  misc-const-correctness.WarnPointersAsPointers: 'true'
+...
